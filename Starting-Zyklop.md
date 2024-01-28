@@ -1,5 +1,5 @@
-Zyklop uses eduart's containers, which automatically start on boot.
-Since Zyklop has little computing power this can take a while, be patient :)
+**Zyklop uses eduart's containers, which automatically start on boot.  
+Since Zyklop has little computing power this can take a while, be patient :)**
 
 ## Power on
 - Flip the power switch on
